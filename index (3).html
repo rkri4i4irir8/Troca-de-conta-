@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contas Fofas - Troca de Contas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Contas<span>Fofas</span></div>
+        <p>O lugar mais fofo para trocar suas contas de jogos!</p>
+        
+        <nav>
+            <ul>
+                <li><a href="#">Início</a></li>
+                <li><a href="#">Contas Disponíveis</a></li>
+                <li><a href="#">Como Funciona</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <div class="container">
+        <section class="intro">
+            <h2>✨ Encontre a conta perfeita para você! ✨</h2>
+            <p>Troque suas contas de jogos de forma segura e fofa com nossa comunidade. Temos contas de diversos jogos como Free Fire, Roblox, Minecraft e muito mais!</p>
+        </section>
+        
+        <section class="account-grid">
+            <!-- Conta 1 -->
+            <div class="account-card">
+                <div class="ribbon">Popular</div>
+                <div class="card-header">Free Fire</div>
+                <div class="card-body">
+                    <div class="game-icon">🔥</div>
+                    <div class="account-details">
+                        <p><i>👑</i> Nível: 50</p>
+                        <p><i>💎</i> Diamantes: 2.500</p>
+                        <p><i>👕</i> Skins: 30+</p>
+                        <p><i>🏆</i> Rank: Diamante</p>
+                    </div>
+                    <button class="trade-btn">Quero Trocar</button>
+                </div>
+            </div>
+            
+            <!-- Conta 2 -->
+            <div class="account-card">
+                <div class="card-header">Roblox</div>
+                <div class="card-body">
+                    <div class="game-icon">🧸</div>
+                    <div class="account-details">
+                        <p><i>👑</i> Robux: 5.000</p>
+                        <p><i>👕</i> Itens Raros: 15</p>
+                        <p><i>🏠</i> Grupos: 3</p>
+                        <p><i>⭐</i> Conta desde: 2018</p>
+                    </div>
+                    <button class="trade-btn">Quero Trocar</button>
+                </div>
+            </div>
+            
+            <!-- Conta 3 -->
+            <div class="account-card">
+                <div class="ribbon">Novo</div>
+                <div class="card-header">Minecraft</div>
+                <div class="card-body">
+                    <div class="game-icon">⛏️</div>
+                    <div class="account-details">
+                        <p><i>🏡</i> Conta Premium</p>
+                        <p><i>🧱</i> Skins: 10+</p>
+                        <p><i>🌍</i> Mundos: 5</p>
+                        <p><i>⭐</i> Conta desde: 2020</p>
+                    </div>
+                    <button class="trade-btn">Quero Trocar</button>
+                </div>
+            </div>
+        </section>
+        
+        <section class="trade-form">
+            <h3>📦 Anuncie Sua Conta</h3>
+            <form>
+                <div class="form-group">
+                    <label for="game">Jogo:</label>
+                    <select id="game" required>
+                        <option value="">Selecione um jogo</option>
+                        <option value="freefire">Free Fire</option>
+                        <option value="roblox">Roblox</option>
+                        <option value="minecraft">Minecraft</option>
+                        <option value="amongus">Among Us</option>
+                        <option value="outro">Outro</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="description">Descrição da Conta:</label>
+                    <textarea id="description" rows="5" required placeholder="Descreva os detalhes da sua conta (nível, itens, conquistas, etc.)"></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="wanted">O que você deseja em troca?</label>
+                    <input type="text" id="wanted" required placeholder="Ex: Conta de Roblox com robux, Conta de Free Fire nível 40+">
+                </div>
+                
+                <div class="form-group">
+                    <label for="contact">Como entrar em contato?</label>
+                    <input type="text" id="contact" required placeholder="Discord, WhatsApp, Instagram, etc.">
+                </div>
+                
+                <button type="submit" class="submit-btn">Anunciar Minha Conta ✨</button>
+            </form>
+        </section>
+    </div>
+    
+    <footer>
+        <p>© 2023 ContasFofas - Todos os direitos reservados</p>
+        <div class="social-icons">
+            <a href="#">📘</a>
+            <a href="#">📸</a>
+            <a href="#">🐦</a>
+            <a href="#">📧</a>
+        </div>
+        <p>Feito com ❤️ para gamers fofos!</p>
+    </footer>
+</body>
+</html>

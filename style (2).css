@@ -1,0 +1,294 @@
+/* Estilos Gerais */
+:root {
+    --rosa-claro: #ffd6e7;
+    --rosa-medio: #ff9ec6;
+    --rosa-escuro: #ff6b9d;
+    --roxo: #d8b4fe;
+    --azul-claro: #c4f1f9;
+    --branco: #ffffff;
+    --preto: #333333;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+}
+
+body {
+    background-color: var(--rosa-claro);
+    color: var(--preto);
+    line-height: 1.6;
+    background-image: url('https://img.freepik.com/vetores-gratis/fundo-abstrato-fofo-com-coracoes_52683-66619.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+/* Cabeçalho */
+header {
+    background-color: var(--rosa-medio);
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-bottom: 5px solid var(--roxo);
+}
+
+.logo {
+    font-size: 2.5rem;
+    color: var(--branco);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+    margin-bottom: 10px;
+}
+
+.logo span {
+    color: var(--roxo);
+}
+
+/* Navegação */
+nav {
+    background-color: var(--branco);
+    padding: 15px;
+    border-radius: 50px;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--preto);
+    font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: var(--rosa-escuro);
+    color: var(--branco);
+}
+
+/* Conteúdo Principal */
+.container {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 40px;
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.intro h2 {
+    color: var(--rosa-escuro);
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+/* Cards de Contas */
+.account-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.account-card {
+    background-color: var(--branco);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    position: relative;
+}
+
+.account-card:hover {
+    transform: translateY(-10px);
+}
+
+.account-card .card-header {
+    background-color: var(--roxo);
+    color: var(--branco);
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.account-card .card-body {
+    padding: 20px;
+}
+
+.account-card .game-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: var(--azul-claro);
+    margin: 0 auto 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    color: var(--rosa-escuro);
+}
+
+.account-card .account-details {
+    margin-bottom: 15px;
+}
+
+.account-card .account-details p {
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+}
+
+.account-card .account-details i {
+    margin-right: 10px;
+    color: var(--rosa-escuro);
+}
+
+.account-card .trade-btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background-color: var(--rosa-escuro);
+    color: var(--branco);
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.account-card .trade-btn:hover {
+    background-color: var(--rosa-medio);
+}
+
+.ribbon {
+    position: absolute;
+    top: 10px;
+    right: -30px;
+    background-color: var(--rosa-escuro);
+    color: white;
+    padding: 5px 30px;
+    transform: rotate(45deg);
+    font-size: 0.8rem;
+    font-weight: bold;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Formulário */
+.trade-form {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 30px;
+    border-radius: 20px;
+    margin-top: 40px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.trade-form h3 {
+    color: var(--rosa-escuro);
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 1.8rem;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--preto);
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid var(--rosa-claro);
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--rosa-escuro);
+    outline: none;
+}
+
+.submit-btn {
+    background-color: var(--roxo);
+    color: var(--branco);
+    border: none;
+    padding: 15px 30px;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: block;
+    margin: 30px auto 0;
+}
+
+.submit-btn:hover {
+    background-color: var(--rosa-escuro);
+    transform: scale(1.05);
+}
+
+/* Rodapé */
+footer {
+    background-color: var(--rosa-medio);
+    color: var(--branco);
+    text-align: center;
+    padding: 30px 0;
+    margin-top: 50px;
+}
+
+.social-icons {
+    margin: 20px 0;
+}
+
+.social-icons a {
+    color: var(--branco);
+    font-size: 1.5rem;
+    margin: 0 10px;
+    transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: var(--roxo);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+    }
+    
+    nav ul li {
+        margin: 5px 0;
+    }
+    
+    .logo {
+        font-size: 2rem;
+    }
+}
